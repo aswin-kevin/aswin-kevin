@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/"><img src="https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Abell35.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="The Curious Case of Abell 35" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"><img src="https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/dragon_egg.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg" alt="The Dragon&#x27;s Egg" width="85%"/></a>
 
-<b>The Curious Case of Abell 35</b><br/>
-<sub>📅 2026 December 2 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>The Dragon&#x27;s Egg</b><br/>
+<sub>📅 2026 December 3 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">Is it a planetary nebula? A bow shock? Or a Strömgren sphere? Today’s image features entry #35 in George Abell’s catalog of planetary nebulas. Typically, a small- to medium-sized star will puff up as it runs out of fuel and will shed layers of gas and dust. The star’s remaining hot core energizes the surrounding gas, making it glow as a planetary nebula. Abell 35, however, does not fit in neatly with the other planetary nebulas. Ultraviolet light from the central binary ’s white dwarf excites surrounding oxygen and hydrogen, causing the gas to glow blue and red, respectively. The system’s motion through interstellar gas and dust may be shaping the oxygen into a bow-shock -like structure. The hydrogen emission does not appear similarly shaped, suggesting some of the glowing hydrogen could be interstellar in origin — like a Strömgren sphere — rather than ejected by the star system. Abell 35&#x27;s exact nature and classification is still an open case.</p>
+<p align="left">Here there be dragons? There are no actual dragons in space, but the featured image shows a beautiful emission nebula called the Dragon&#x27;s Egg. It earned this name due to its shape and closeness to another striking nebula known as the Dragons of Ara. What we see as the &quot; egg &quot; is gas that was ejected from the central star and is ionized by its radiation. This seemingly central star is still the object of active studies. It is a binary of two massive O-type stars, possibly the result of an earlier merger in a triple star system. They orbit each other so closely that they can&#x27;t be seen as individual stars through an ordinary telescope, but detailed observation of their combined light using spectroscopy allows us to tell them apart. In some East Asian stories, dragons protect treasures of wisdom instead of gold. The Dragon&#x27;s Egg is helping us to improve our knowledge of the fates and properties of massive stars.</p>
 </details>
 
 </div>
