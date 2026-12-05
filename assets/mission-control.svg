@@ -28,12 +28,12 @@
 
 <circle cx="40" cy="42" r="5" fill="#22c55e" class="dot"/>
 <text x="54" y="47" class="hdr">MISSION CONTROL · TELEMETRY</text>
-<text x="1160" y="47" class="meta" text-anchor="end">LAST SYNC 2026-12-02 10:53 UTC · 8.9 YEARS IN ORBIT</text>
+<text x="1160" y="47" class="meta" text-anchor="end">LAST SYNC 2026-12-05 20:29 UTC · 8.9 YEARS IN ORBIT</text>
 
   <g class="row" style="animation-delay:0.00s">
     <text x="50" y="118" class="icon">★</text>
     <text x="78" y="104" class="lbl">STARS COLLECTED</text>
-    <text x="78" y="128" class="val">9</text>
+    <text x="78" y="128" class="val">10</text>
     <line x1="78" y1="138" x2="300" y2="138" class="rule"/>
   </g>
   <g class="row" style="animation-delay:0.12s">
