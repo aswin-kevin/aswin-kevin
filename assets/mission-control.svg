@@ -28,7 +28,7 @@
 
 <circle cx="40" cy="42" r="5" fill="#22c55e" class="dot"/>
 <text x="54" y="47" class="hdr">MISSION CONTROL · TELEMETRY</text>
-<text x="1160" y="47" class="meta" text-anchor="end">LAST SYNC 2026-12-05 20:29 UTC · 8.9 YEARS IN ORBIT</text>
+<text x="1160" y="47" class="meta" text-anchor="end">LAST SYNC 2026-12-06 20:30 UTC · 9.0 YEARS IN ORBIT</text>
 
   <g class="row" style="animation-delay:0.00s">
     <text x="50" y="118" class="icon">★</text>

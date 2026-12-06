@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1024&amp;h=627&amp;fit=clip" alt="MESSENGER&#x27;s First Day" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2019-july-10-4000-exoplanets/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/programs/cosmic-origins/images/misc/news-thumbnail.png?w=594&amp;h=516&amp;fit=clip" alt="4000 Exoplanets" width="85%"/></a>
 
-<b>MESSENGER&#x27;s First Day</b><br/>
-<sub>📅 2026 December 5 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>4000 Exoplanets</b><br/>
+<sub>📅 2019 July 10 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">One solar day on a planet is the length of time from noon to noon. A solar day lasts 24 hours on planet Earth. On Mercury a solar day is about 176 Earth days long and beginning in April 2011, during its first Mercury solar day in orbit, the MESSENGER spacecraft imaged nearly the entire surface of the innermost planet. The image data was used to generate a global monochrome map at 250 meters per pixel resolution and a 1 kilometer per pixel resolution color map. Shown here are examples of both monochrome (left) and color maps. The mosaics were constructed from thousands of images made under uniform lighting conditions, and centered along the planet&#x27;s 75 degrees East longitude meridian. After more than 4 years in Mercury orbit, the MESSENGER spacecraft was targeted to impact the surface on April 30, 2015. That marked the end of the first Mercury orbiter&#x27;s pioneering exploration of the rocky terrestrial world.</p>
+<p align="left">Over 4000 planets are now known to exist outside our Solar System. Known as exoplanets, this milestone was passed last month, as recorded by NASA&#x27;s Exoplanet Archive. The featured video highlights these exoplanets in sound and light, starting chronologically from the first confirmed detection in 1992. The entire night sky is first shown compressed with the central band of our Milky Way Galaxy making a giant U. Exoplanets detected by slight jiggles in their parents-star&#x27;s colors (radial velocity) appear in pink, while those detected by slight dips in their parent star&#x27;s brightness (transit) are shown in purple. Further, those exoplanets imaged directly appear in orange, while those detected by gravitationally magnifying the light of a background star (microlensing) are shown in green. The faster a planet orbits its parent star, the higher the accompanying tone played. The retired Kepler satellite has discovered about half of these first 4000 exoplanets in just one region of the sky, while the new TESS mission is on track to find even more, all over the sky, orbiting the brightest nearby stars. Finding exoplanets not only helps humanity to better understand the potential prevalence of life elsewhere in the universe, but also how our Earth and Solar System were formed. Follow APOD on Instagram in: English, Indonesian, or Persian</p>
 </details>
 
 </div>
