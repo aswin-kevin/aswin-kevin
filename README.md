@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2019-july-10-4000-exoplanets/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/programs/cosmic-origins/images/misc/news-thumbnail.png?w=594&amp;h=516&amp;fit=clip" alt="4000 Exoplanets" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1024&amp;h=689&amp;fit=clip" alt="Deep Andromeda" width="85%"/></a>
 
-<b>4000 Exoplanets</b><br/>
-<sub>📅 2019 July 10 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Deep Andromeda</b><br/>
+<sub>📅 2026 December 7 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">Over 4000 planets are now known to exist outside our Solar System. Known as exoplanets, this milestone was passed last month, as recorded by NASA&#x27;s Exoplanet Archive. The featured video highlights these exoplanets in sound and light, starting chronologically from the first confirmed detection in 1992. The entire night sky is first shown compressed with the central band of our Milky Way Galaxy making a giant U. Exoplanets detected by slight jiggles in their parents-star&#x27;s colors (radial velocity) appear in pink, while those detected by slight dips in their parent star&#x27;s brightness (transit) are shown in purple. Further, those exoplanets imaged directly appear in orange, while those detected by gravitationally magnifying the light of a background star (microlensing) are shown in green. The faster a planet orbits its parent star, the higher the accompanying tone played. The retired Kepler satellite has discovered about half of these first 4000 exoplanets in just one region of the sky, while the new TESS mission is on track to find even more, all over the sky, orbiting the brightest nearby stars. Finding exoplanets not only helps humanity to better understand the potential prevalence of life elsewhere in the universe, but also how our Earth and Solar System were formed. Follow APOD on Instagram in: English, Indonesian, or Persian</p>
+<p align="left">What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core, and spiral arms traced by clouds of bright blue stars. The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy. Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda. Tomorrow&#x27;s Picture: Roman Sees</p>
 </details>
 
 </div>
