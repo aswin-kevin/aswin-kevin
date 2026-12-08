@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1024&amp;h=689&amp;fit=clip" alt="Deep Andromeda" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1024&amp;h=637&amp;fit=clip" alt="Carina Nebula Complex from Roman Space Telescope" width="85%"/></a>
 
-<b>Deep Andromeda</b><br/>
-<sub>📅 2026 December 7 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Carina Nebula Complex from Roman Space Telescope</b><br/>
+<sub>📅 2026 December 8 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy. To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core, and spiral arms traced by clouds of bright blue stars. The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy. Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda. Tomorrow&#x27;s Picture: Roman Sees</p>
+<p align="left">How do stars form and die? To help answer this question, NASA &#x27;s new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near young stars. Roman&#x27;s image captures a wide field that includes Carina&#x27;s Cosmic Cliffs of star formation on the lower right of the central bubble, imaged in 2022 by the James Webb Space Telescope. This mostly infrared picture has been mapped to different visible colors, including the blue-colored circular arcs of gas visible on the upper left. Generally, Roman will frequently return to its wide fields to allow the exploration of the variability of our universe, being projected to reveal evidence of thousands of extrasolar planets and discover multitudes of universe -calibrating supernovas. Tomorrow: Gaia planets</p>
 </details>
 
 </div>
