@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1024&amp;h=637&amp;fit=clip" alt="Carina Nebula Complex from Roman Space Telescope" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-april-19-eye-on-the-milky-way/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/april/EyeOnMW_Claro_1380.jpg?w=706&amp;h=1024&amp;fit=clip" alt="Eye on the Milky Way" width="85%"/></a>
 
-<b>Carina Nebula Complex from Roman Space Telescope</b><br/>
-<sub>📅 2026 December 8 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Eye on the Milky Way</b><br/>
+<sub>📅 2026 April 19 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">How do stars form and die? To help answer this question, NASA &#x27;s new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previously unseen details in glowing gas and dark dust near young stars. Roman&#x27;s image captures a wide field that includes Carina&#x27;s Cosmic Cliffs of star formation on the lower right of the central bubble, imaged in 2022 by the James Webb Space Telescope. This mostly infrared picture has been mapped to different visible colors, including the blue-colored circular arcs of gas visible on the upper left. Generally, Roman will frequently return to its wide fields to allow the exploration of the variability of our universe, being projected to reveal evidence of thousands of extrasolar planets and discover multitudes of universe -calibrating supernovas. Tomorrow: Gaia planets</p>
+<p align="left">Have you ever had stars in your eyes? It appears that the eye on the left does, and moreover, it appears to be gazing at even more stars. The featured 27-frame mosaic was taken in 2019 from Ojas de Salar in the Atacama Desert of Chile. The eye is actually a small lagoon captured reflecting the dark night sky as the Milky Way Galaxy arched overhead. The seemingly smooth band of the Milky Way is really composed of billions of stars, but decorated with filaments of light-absorbing dust and red-glowing nebulas. Additionally, both Jupiter (slightly left the galactic arch) and Saturn (slightly to the right) are visible. The lights of small towns dot the unusual vertical horizon. The rocky terrain around the lagoon appears to some more like the surface of Mars than our Earth. Sky Surprise: What picture did APOD feature on your birthday? (after 1995)</p>
 </details>
 
 </div>
