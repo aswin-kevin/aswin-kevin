@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-april-19-eye-on-the-milky-way/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/april/EyeOnMW_Claro_1380.jpg?w=706&amp;h=1024&amp;fit=clip" alt="Eye on the Milky Way" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=1024&amp;h=676&amp;fit=clip" alt="Galaxies in the Furnace" width="85%"/></a>
 
-<b>Eye on the Milky Way</b><br/>
-<sub>📅 2026 April 19 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Galaxies in the Furnace</b><br/>
+<sub>📅 2026 December 11 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">Have you ever had stars in your eyes? It appears that the eye on the left does, and moreover, it appears to be gazing at even more stars. The featured 27-frame mosaic was taken in 2019 from Ojas de Salar in the Atacama Desert of Chile. The eye is actually a small lagoon captured reflecting the dark night sky as the Milky Way Galaxy arched overhead. The seemingly smooth band of the Milky Way is really composed of billions of stars, but decorated with filaments of light-absorbing dust and red-glowing nebulas. Additionally, both Jupiter (slightly left the galactic arch) and Saturn (slightly to the right) are visible. The lights of small towns dot the unusual vertical horizon. The rocky terrain around the lagoon appears to some more like the surface of Mars than our Earth. Sky Surprise: What picture did APOD feature on your birthday? (after 1995)</p>
+<p align="left">An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax, the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope, astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy&#x27;s center, and producing far flung star streams in loops and shells. Light from their close encounter would have reached Earth some 100 million years ago. In the sharp Roman image, the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. Complex dust lanes visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the Fornax galaxy cluster, NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission extending well beyond this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman&#x27;s characteristic 12 spike diffraction pattern.</p>
 </details>
 
 </div>
