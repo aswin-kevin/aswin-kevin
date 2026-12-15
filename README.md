@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic_Rosadzinski_6000.jpg?w=1024&amp;fit=clip" alt="Geminid Meteors over MAGIC Telescopes" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low.jpg?w=1024&amp;fit=clip" alt="Filaments on the Rotating Sun" width="85%"/></a>
 
-<b>Geminid Meteors over MAGIC Telescopes</b><br/>
-<sub>📅 2026 December 13 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Filaments on the Rotating Sun</b><br/>
+<sub>📅 2026 December 15 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">What&#x27;s crashing into Earth&#x27;s atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System. The dust grains originated from asteroid 3200 Phaethon, which produced last year&#x27;s remarkably active Geminid meteor shower. This week, this year&#x27;s Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands of exposures over five mid-December nights last year. The flashing meteor streak s can be traced back to the shower&#x27;s sky radiant in the constellation Gemini. Also visible are the central band of our Milky Way Galaxy and iconic nebulas in the adjacent constellation Orion. Conversely, traveling at the speed of light, cosmic gamma rays impacting Earth&#x27;s atmosphere generated showers too, but showers of high-energy particles. Like with meteors, these even briefer flashes of light can also be traced back to the direction of the initial incoming gamma ray. Tracking these faster flashes are the foreground dishes of the LST -1 and MAGIC telescope s, Earth-based gamma-ray observatories on the Canary Island of La Palma, Spain.</p>
+<p align="left">Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere. As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why? Because the Sun isn&#x27;t solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “ differential rotation ”, meaning different parts rotate at different speeds. The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun&#x27;s magnetic fields, powering flares and eruptions. By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.</p>
 </details>
 
 </div>
