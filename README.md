@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low.jpg?w=1024&amp;fit=clip" alt="Filaments on the Rotating Sun" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=763&amp;h=1024&amp;fit=clip" alt="LBN 777: the Baby Eagle Nebula" width="85%"/></a>
 
-<b>Filaments on the Rotating Sun</b><br/>
-<sub>📅 2026 December 15 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>LBN 777: the Baby Eagle Nebula</b><br/>
+<sub>📅 2026 December 16 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">Why does the Sun look like a fuzzy tennis ball? Today’s hydrogen-light image is a 12-day composite from May 2026, inverted in brightness to highlight cooler, typically dark filaments of plasma in the Sun’s magnetically active chromosphere. As the Sun rotates from left to right, a pattern emerges: the fuzzy, ribbon-like filaments near the equator stretch. Why? Because the Sun isn&#x27;t solid. Earth’s crust keeps every piece moving at the same rate. Unlike Earth, the Sun is a huge ball of fluid-like plasma subject to “ differential rotation ”, meaning different parts rotate at different speeds. The Sun’s equator spins every 25 days, faster than its poles spinning every 35 days. The uneven spinning shears the plasma and twists the Sun&#x27;s magnetic fields, powering flares and eruptions. By comparing how filaments and other magnetic features move, we learn more about how these structures connect to each other and shape the Sun’s complex magnetic field.</p>
+<p align="left">From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula. It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud, a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula, for example, was seen by the Mayans as a cosmic fire of creation. The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see?</p>
 </details>
 
 </div>
