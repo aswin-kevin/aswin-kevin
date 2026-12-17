@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=763&amp;h=1024&amp;fit=clip" alt="LBN 777: the Baby Eagle Nebula" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Gemiìnidas.jpeg?w=1024&amp;fit=clip" alt="Geminids Between Winter Walnut Trees" width="85%"/></a>
 
-<b>LBN 777: the Baby Eagle Nebula</b><br/>
-<sub>📅 2026 December 16 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Geminids Between Winter Walnut Trees</b><br/>
+<sub>📅 2026 December 17 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">From Baby Eagle to baby stars! Today’s image reveals LBN 777, also known as the Baby Eagle Nebula. Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula. It is fitting that the Baby Eagle is located in the Taurus Molecular Cloud, a network of cold clouds of dust and molecular hydrogen that clump together to form baby stars. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. The Orion Nebula, for example, was seen by the Mayans as a cosmic fire of creation. The Coal Sack Nebula forms the head of the Celestial Emu in some Aboriginal cultures. What creature do you see?</p>
+<p align="left">Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere &#x27;s winter. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins, or you might look out for one of the next opportunities. Unusually for meteor showers, the Geminids are caused by dust grains from an asteroid, not by a comet. Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results. Gallery: Geminids Meteor Shower of 2026</p>
 </details>
 
 </div>
