@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Gemiìnidas.jpeg?w=1024&amp;fit=clip" alt="Geminids Between Winter Walnut Trees" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=1024&amp;h=576&amp;fit=clip" alt="Candidate GRB Lens Pair" width="85%"/></a>
 
-<b>Geminids Between Winter Walnut Trees</b><br/>
-<sub>📅 2026 December 17 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Candidate GRB Lens Pair</b><br/>
+<sub>📅 2026 December 18 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño, Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere &#x27;s winter. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins, or you might look out for one of the next opportunities. Unusually for meteor showers, the Geminids are caused by dust grains from an asteroid, not by a comet. Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results. Gallery: Geminids Meteor Shower of 2026</p>
+<p align="left">Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA &#x27;s Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA&#x27;s Fermi and Swift missions detected four GRB s -- again not unusual. What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations. An exciting claim first made by citizen scientist Cameron Buccellato -- who found the pair using SI -- is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed. If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing. Gravitational lensing of GRBs could, in principle, enable science that includes calibrations of the expansion rate and composition of our universe.</p>
 </details>
 
 </div>
