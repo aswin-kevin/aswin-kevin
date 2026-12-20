@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2019-december-21-solstice-to-solstice-solargraph-timelapse/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/astro/programs/cosmic-origins/images/misc/news-thumbnail.png?w=594&amp;h=516&amp;fit=clip" alt="Solstice to Solstice Solargraph Timelapse" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&amp;h=1024&amp;fit=clip" alt="Solstice: A Year of California Sunsets" width="85%"/></a>
 
-<b>Solstice to Solstice Solargraph Timelapse</b><br/>
-<sub>📅 2019 December 21 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Solstice: A Year of California Sunsets</b><br/>
+<sub>📅 2026 December 20 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">The 2019 December Solstice, on the first day of winter in planet Earth&#x27;s northern hemisphere and summer in the south, is at 4:19 Universal Time December 22. That&#x27;s December 21 for North America, though. Celebrate with a timelapse animation of the Sun&#x27;s seasonal progression through the sky. It was made with solargraph images from an ingenious array of 27 pinhole cameras. The first frame from the Solarcan camera matrix was recorded near December 21, 2018. The last frame in the series finished near June 21, 2019, the northern summer solstice. All 27 camera exposures were started at the same time, with a camera covered and removed from the array once a week. Viewed consecutively the pinhole camera pictures accumulate the traces of the Sun&#x27;s daily path from winter (bottom) to summer (top) solstice. Traces of the Sun&#x27;s path are reflected by the foreground Williestruther Loch, in the Scottish Borders. Just select the image or follow this link to play the entire 27 frame (gif) timelapse.</p>
+<p align="left">Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica, California, USA. The camera is always facing west, with north toward the right and south toward the left. Although the Sun always sets in the west in general, it sets furthest to the south of west on the December solstice, and furthest north of west on the June solstice. Tomorrow is the December solstice, the day of least sunlight in the Northern Hemisphere and of most sunlight in the Southern Hemisphere. Solar heating and stored energy in the Earth&#x27;s surface and atmosphere are near their lowest during winter, making the winter months usually the coldest of the year. On the brighter side, in the north, daylight hours will now increase every day until June.</p>
 </details>
 
 </div>
