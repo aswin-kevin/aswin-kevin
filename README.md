@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&amp;h=773&amp;fit=clip" alt="NGC 1365: The Great Barred Spiral Galaxy" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2018-april-27-gaias-milky-way/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2018/april/Gaia_s_sky_in_colour_g.jpg?w=1024&amp;h=645&amp;fit=clip" alt="Gaia&#x27;s Milky Way" width="85%"/></a>
 
-<b>NGC 1365: The Great Barred Spiral Galaxy</b><br/>
-<sub>📅 2026 December 21 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Gaia&#x27;s Milky Way</b><br/>
+<sub>📅 2018 April 27 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">Have you heard of island universes? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365, called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly. However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies. The central bar is easily visible (compare it with the Whirlpool Galaxy), but this could be a double-barred galaxy. The bar drives gas into an accretion disk that feeds and spins up its central supermassive black hole. X-ray observations tell us that this black hole is spinning close to the speed of light. More recently, infrared observations pierced through the dust to show details of intense star formation at a rate 10 times higher than in our Milky Way. This galaxy is roughly 60 million light-years away from us, a faraway island in the cosmic ocean. Tomorrow&#x27;s image: what&#x27;s next?</p>
+<p align="left">This grand allsky view of our Milky Way and nearby galaxies is not a photograph. It&#x27;s a map based on individual measurements for nearly 1.7 billion stars. The astronomically rich data set used to create it, the sky-scanning Gaia satellite&#x27;s second data release, includes remarkably precise determinations of position, brightness, colour, and parallax distance for 1.3 billion stars. Of course, that&#x27;s about 1 percent of the total number of stars in the Milky Way. The flat plane of our galaxy still dominates the view. Home to most Milky Way stars it stretches across the center of Gaia&#x27;s stellar data map. Voids and rifts along the galactic plane correspond to starlight-obscuring interstellar dust clouds. At lower right are stars of the Large and Small Magellanic Clouds, neighboring galaxies that lie just beyond the Milky Way.</p>
 </details>
 
 </div>
