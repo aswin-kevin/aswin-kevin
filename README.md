@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2018-april-27-gaias-milky-way/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2018/april/Gaia_s_sky_in_colour_g.jpg?w=1024&amp;h=645&amp;fit=clip" alt="Gaia&#x27;s Milky Way" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.jpg?w=1024&amp;fit=clip" alt="The Missing Corpse in SNR G156.2+5.7" width="85%"/></a>
 
-<b>Gaia&#x27;s Milky Way</b><br/>
-<sub>📅 2018 April 27 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>The Missing Corpse in SNR G156.2+5.7</b><br/>
+<sub>📅 2026 December 23 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">This grand allsky view of our Milky Way and nearby galaxies is not a photograph. It&#x27;s a map based on individual measurements for nearly 1.7 billion stars. The astronomically rich data set used to create it, the sky-scanning Gaia satellite&#x27;s second data release, includes remarkably precise determinations of position, brightness, colour, and parallax distance for 1.3 billion stars. Of course, that&#x27;s about 1 percent of the total number of stars in the Milky Way. The flat plane of our galaxy still dominates the view. Home to most Milky Way stars it stretches across the center of Gaia&#x27;s stellar data map. Voids and rifts along the galactic plane correspond to starlight-obscuring interstellar dust clouds. At lower right are stars of the Large and Small Magellanic Clouds, neighboring galaxies that lie just beyond the Milky Way.</p>
+<p align="left">What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required almost 400 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays. Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova, leaving behind a neutron star or black hole. Neither has been found. Was the central object expelled? Does this mean SNR G156.2+5.7 comes from a different type of supernova? Or is there a missing, faint corpse lurking in its center?</p>
 </details>
 
 </div>
