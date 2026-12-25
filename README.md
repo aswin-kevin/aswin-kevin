@@ -75,15 +75,15 @@ Away from the screen, I build **FPV freestyle drones from scratch**: every compo
 <!-- APOD:START -->
 <div align="center">
 
-<a href="https://science.nasa.gov/image-article/apod-2025-december-25-unicorn-fox-fur-and-christmas-tree/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2025/december/IMG_7311.jpeg?w=686&amp;h=1024&amp;fit=clip" alt="Unicorn, Fox Fur and Christmas Tree" width="85%"/></a>
+<a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&amp;h=627&amp;fit=clip" alt="Star Forming Region S106: The Celestial Snow Angel" width="85%"/></a>
 
-<b>Unicorn, Fox Fur and Christmas Tree</b><br/>
-<sub>📅 2025 December 25 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
+<b>Star Forming Region S106: The Celestial Snow Angel</b><br/>
+<sub>📅 2026 December 25 · via <a href="https://science.nasa.gov/apod/">NASA APOD</a></sub>
 
 <details>
 <summary><sub>🔭 Read NASA's explanation</sub></summary>
 <br/>
-<p align="left">A star forming region cataloged as NGC 2264, this beautiful but complex arrangement of interstellar gas and dust is about 2,700 light-years distant in the faint but fanciful constellation Monoceros, the Unicorn. Seen toward the celestial equator and near the plane of our Milky Way galaxy, the seasonal skyscape mixes reddish emission nebulae excited by energetic light from newborn stars with dark interstellar dust clouds. Where the otherwise obscuring dust clouds lie close to the hot, young stars, they also reflect starlight, forming blue reflection nebulae. In fact, bright variable star S Monocerotis is immersed in a blue-tinted haze near center. Arrayed with a simple triangular outline above S Monocerotis, the stars of NGC 2264 are popularly known as the Christmas Tree star cluster. Carved by energetic starlight, the Cone Nebula sits upside down at the apex of this cosmic Christmas tree while the dusty, convoluted pelt of glowing gas and dust under the tree is called the Fox Fur Nebula. This rich telescopic frame spans about 1.5 degrees or 3 full moons on the sky top to bottom, covering nearly 80 light-years at the distance of NGC 2264.</p>
+<p align="left">How does an angel get its wings? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 (S106), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA&#x27;s Chandra X-ray Observatory. At the center there is a massive, hot star called IRS4 (Infrared Source 4). It has about 20 times the mass of our sun, lies at a distance of approximately 2000 light-years from Earth and it is estimated to be only about 100,000 years old. IRS4 will eventually go supernova and turn into a neutron star or a black hole. For now, the ultraviolet light of this star ionizes the gas around it, which shines as an emission nebula, shaping the wings of the Celestial Snow Angel. Tomorrow&#x27;s image: nuit étoilée</p>
 </details>
 
 </div>
